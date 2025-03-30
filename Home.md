@@ -4,6 +4,9 @@
 
 [tocend]: # (toc end)
 
+THIS IS A COPY OF THE ORIGINAL WIKI!
+I'm trying to translate it to a CHINESE version!
+
 ![https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1701_dogs102_uno_board_320.jpg](https://raw.githubusercontent.com/wiki/olikraus/u8g2/img/uc1701_dogs102_uno_board_320.jpg) 
 
 
